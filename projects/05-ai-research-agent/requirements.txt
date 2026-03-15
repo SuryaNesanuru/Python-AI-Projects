@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-community
+duckduckgo-search
+beautifulsoup4
+python-dotenv
+pydantic
+pytest
