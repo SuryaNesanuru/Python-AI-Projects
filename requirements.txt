@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+pydantic
+requests
+beautifulsoup4
+pandas
+langchain
+crewai
+openai
+python-dotenv
+pytest
+black
+openai-whisper
+pypdf2
+python-multipart
